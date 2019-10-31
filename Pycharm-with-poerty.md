@@ -22,5 +22,5 @@
 - **終わり！！**
 
 #### 参考サイト
-[PycharmのProject:Interpreterで、PoetryのPythonを指定する](https://qiita.com/shigeru0215/items/e1c070f497345a478e69)
-[Poetry: Python の依存関係管理とパッケージングを支援するツール](https://org-technology.com/posts/python-poetry.html)
+- [PycharmのProject:Interpreterで、PoetryのPythonを指定する](https://qiita.com/shigeru0215/items/e1c070f497345a478e69)
+- [Poetry: Python の依存関係管理とパッケージングを支援するツール](https://org-technology.com/posts/python-poetry.html)
