@@ -2,6 +2,7 @@
 
 ### STEP1 
 - まずは，[README.md](https://github.com/KatLab-MiyazakiUniv/CameraSystem)の通り進めてください．
+---
 ### STEP2
 - Pycharmの`Preference`->`Project: CameraSystem` -> `Project Interpreter`を開く．
 
@@ -10,6 +11,7 @@
 
 例えば，プロジェクト名が`AAA`なら，`Project: AAA`というのがあるはずです．
 
+---
 ### STEP3
 - `Project Interpreter`を開いたら右上に歯車のマークがあると思うので，クリックします．
 - 歯車をクリックして，`Add`をクリックします．
@@ -20,10 +22,10 @@
 - STEP1がきちんとできているとプロジェクト内に`.venv`フォルダがあるので，`.venv` -> `bin` -> `python`を選択後，右下の`OK`をクリックします．
 - 設定まで少し時間がかかるので待ちます．
 - **終わり！！**
-
+---
 #### 参考サイト
 - [PycharmのProject:Interpreterで、PoetryのPythonを指定する](https://qiita.com/shigeru0215/items/e1c070f497345a478e69)
 - [Poetry: Python の依存関係管理とパッケージングを支援するツール](https://org-technology.com/posts/python-poetry.html)
-
+---
 ##### お願い
 誰か画像入れて！！！
