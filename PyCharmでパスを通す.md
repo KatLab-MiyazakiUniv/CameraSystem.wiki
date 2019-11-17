@@ -1,6 +1,6 @@
 ### PyCharmで楽しみたい人は以下の手順でパスの設定をしてください．
 
-#### 以下のフォルダを右クリック -> `Mark as Directory` -> `Sources Root`
+以下のフォルダを`右クリック` -> `Mark as Directory` -> `Sources Root`
 - `block_bingo`
 - `bluetooth`
 - `decicion_points`
